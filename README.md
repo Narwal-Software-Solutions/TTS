@@ -199,4 +199,4 @@ python tools/test_tts_pipeline.py
 ---
 
 ## 📄 License
-Apache-2.0. Copyright (c) 2026 Narwal Industries.
+Apache-2.0. Copyright (c) 2026 Narwal Software Solutions.
